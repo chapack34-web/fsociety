@@ -1,0 +1,27 @@
+{
+  "name": "fsociety-desktop",
+  "version": "0.1.0",
+  "description": "Fsociety — ventana de escritorio para el Web OS (creado por Mateo Romero)",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "pack:win": "electron-builder --win portable",
+    "pack:dir": "electron-builder --dir"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.mateoromero.fsociety",
+    "productName": "Fsociety",
+    "copyright": "Mateo Romero",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "offline.html"],
+    "win": {
+      "target": ["portable", "nsis"],
+      "artifactName": "Fsociety-${version}-Setup.${ext}"
+    }
+  }
+}

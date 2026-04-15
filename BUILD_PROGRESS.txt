@@ -1,0 +1,38 @@
+[2026-04-14 00:00] Inicio de ejecucion continua de fases solicitadas.
+- Base existente verificada: API + dashboard inicial.
+- Siguiente bloque: convertir frontend en "Web OS" defensivo con apps internas.
+
+[2026-04-14 00:10] API extendida y persistencia inicial.
+- Nuevos endpoints: overview, intel, forensics, labs, reportes.
+- Auditoria persistente en archivo JSONL.
+- Consentimientos guardados y recargados automaticamente.
+
+[2026-04-14 00:20] Web OS defensivo implementado.
+- Launcher con buscador de apps y ventanas activas.
+- Apps: controles legales, topologia, trafico, intel, forensics, labs, reportes, auditoria, offline search.
+- Animaciones UI y sonido sintetico para interacciones.
+
+[2026-04-14 00:30] Operacion y documentacion.
+- Script `start-fsociety.ps1` para arranque rapido en Windows.
+- README ampliado con arquitectura y flujo legal obligatorio.
+
+[2026-04-14 00:40] Validaciones tecnicas.
+- Estructura final verificada en disco.
+- Pendiente en esta maquina: instalar Python (alias de ejecucion no disponible) para compilar/levantar API.
+
+[2026-04-15] Entrega masiva: instalable, web, publicacion.
+- PWA: manifest.json, iconos SVG, service worker (cache basica), RegisterSW en layout.
+- Front: NEXT_PUBLIC_API_URL, next.config standalone para Docker.
+- API: CORS configurable (FSOCIETY_CORS_ORIGINS), GET /catalog/modules.
+- Docker: Dockerfile.api, Dockerfile.web, docker-compose.yml.
+- Escritorio: apps/desktop (Electron + electron-builder).
+- Infra: nginx.example.conf, .gitignore, .env.example (web y api).
+- Documentacion: DEPLOY.md (publicar en Vercel, Railway, Render, VPS), curriculum en docs/curriculum/.
+- README actualizado con tabla de formatos y enlace a DEPLOY.md.
+
+[2026-04-15] Vision Lab + onboarding + bugs.
+- Nueva app Vision Lab: camara + COCO-SSD local (@tensorflow/tfjs), HUD urbano simulado, avisos de privacidad.
+- next.config: transpilePackages para TensorFlow.
+- RegisterSW solo en produccion (evita conflictos en dev).
+- ONBOARDING.md: guia desde cero (cuentas GitHub, Vercel, Railway, Git push, checklist).
+- README: enlaces ONBOARDING + Vision Lab.
